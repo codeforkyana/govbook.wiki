@@ -10,6 +10,8 @@ https://github.com/codeforkyana/govbook/blob/master/data/downloads/contacts.csv
 
 We encourage anyone who wants to help to send us additional information.
 
+Because the original site was based on a file from the Illinois Comptroller's office, it has a set of predefined fields that may or may not make sense for Kentucky. A couple of open questions are: 1) can we get data from one or more government agencies to populate this site; and 2) are these the right fields for Kentucky agencies?
+
 The file format is broken down into these main sections, with the following fields:
 
 ## File format
